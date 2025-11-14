@@ -38,7 +38,7 @@ This project performs exploratory data analysis (EDA) on the **Ames Housing data
 - **Data Issues:** Columns such as PoolQC, Alley, and FireplaceQu have many missing values; skewed variables may need log transformation.
 
 ## Tools & Libraries
-- Python 3.x  
+- Python 3.12.4  
 - Pandas, NumPy — data manipulation  
 - Matplotlib, Seaborn — data visualization  
 - Scikit-learn — feature selection and encoding  
